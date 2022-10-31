@@ -2,4 +2,4 @@ Clusters is a stand-alone server that will run in your background. Clusters will
 
 Clusters have been tested and have passed the initial test. Next, Clusters will be implemented with JellyChain to test connecting with multiple devices.
 
-The Zero Downtime server runs an infinite loop on the Cluster.fork function. This will give it almost unlimited processes. Keeping zero downtime. (no-kill server)
+The Zero Downtime server runs an infinite loop on the Cluster.fork function. This will give it almost unlimited processes. Keeping zero downtime and allowing us to connect to multiple devices. (no-kill server)
